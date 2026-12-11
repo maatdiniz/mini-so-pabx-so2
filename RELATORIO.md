@@ -1,6 +1,7 @@
 # Relatório Técnico — Mini Sistema Operacional de Controle de Ramal PABX via AMI
 
 **Disciplina:** Sistemas Operacionais II  
+**Professor:** Fernando Gonçalves Abadia  
 **Aluno:** Matheus Nogueira Diniz Amorim  
 **Data:** 11/12/2026  
 **Projeto:** Mini SO de Controle Concorrente em C (`mini_so_pabx`)  
