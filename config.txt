@@ -1,0 +1,31 @@
+# Configuracao do Mini SO de Controle PABX (Sistemas Operacionais II)
+# Permissao automatica aplicada pelo programa: 0600
+
+# Endereco do servidor Asterisk / FreePBX 17 (LXC 104 via LAN/Tailscale)
+AMI_HOST=192.168.0.204
+AMI_PORT=5038
+AMI_USER=miniso
+AMI_SECRET=trocar_segredo_ami
+
+# Ramal monitorado e controlado
+TARGET_EXTEN=1001
+
+# Intervalo do Watchdog periodico em segundos (sem busy-wait)
+WATCHDOG_INTERVAL_SEC=5
+
+# 1 = Modo Simulacao offline (nao depende de rede para testes/avaliacao)
+# 0 = Modo Real conectado via socket TCP na porta 5038 da AMI
+MODO_SIMULACAO=1
+
+# 0 = inicia livre | 1 = inicia em Modo Nao Perturbe (bloqueia chamadas)
+DND_INICIAL=0
+
+# Seguranca: PIN para acoes criticas e limite de tentativas
+ADMIN_PIN=1234
+MAX_PIN_ATTEMPTS=3
+
+# Arquivo de log (permissao automatica 0640)
+LOG_PATH=log.txt
+
+# Numeros bloqueados inicialmente (separados por virgula)
+BLACKLIST=9999,08001234
